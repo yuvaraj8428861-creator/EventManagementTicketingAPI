@@ -1,0 +1,6 @@
+@EventManagementTicketingAPI_HostAddress = http://localhost:5152
+
+GET {{EventManagementTicketingAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
